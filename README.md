@@ -1,6 +1,6 @@
 # Web Layout — UC2
 
-Projeto de desenvolvimento web criado durante meus estudos de Engenharia/Tecnologia.
+Projeto de estudos de desenvolvimento web (UC2), com HTML, CSS e JavaScript.
 
 ## Objetivo
 Desenvolver uma interface web aplicando conceitos de estrutura, estilização e interatividade.
@@ -9,3 +9,6 @@ Desenvolver uma interface web aplicando conceitos de estrutura, estilização e 
 - HTML
 - CSS
 - JavaScript
+
+
+
